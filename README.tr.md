@@ -2,7 +2,9 @@
 
 [**English**](./README.md) · [Vardenk](https://github.com/TReaperTR/Vardenk) · [ReapeR Rewards](https://github.com/TReaperTR/reaper-rewards) · [Topluluk](https://reaperguild.com/)
 
-İki açık kaynak projenin bakımını üstleniyorum. **Vardenk** ile ev ve dükkân bütçesini, **ReapeR Rewards** ile topluluklarda günlük ödülleri takip etmek mümkün. Günlük hayatta karşılaşılan sorunları ChatGPT ve Codex yardımıyla çalışan özelliklere ve testlere dönüştürüyorum.
+Finans araçları ve oyun sistemleri tasarlıyorum. İşe, bir esnafın ev bütçesinden dükkân kasasına geçmesi ya da bir oyuncunun ödül düğmesine iki kez dokunması gibi günlük durumlardan başlıyorum. Bu senaryoları kodlarken ve test ederken yapay zekâdan yararlanıyorum.
+
+İki açık kaynak projenin bakımını üstleniyorum. **Vardenk** ve **ReapeR Rewards** projelerini örnek verilerle deneyebilirsin.
 
 ## [Vardenk](https://github.com/TReaperTR/Vardenk) · Kişisel bütçe ve işletme kasası
 
@@ -12,7 +14,7 @@
 
 Kaynak kodunu 8.0.0 sürümünde açtım. [Sürüm notlarında](https://github.com/TReaperTR/Vardenk/blob/main/CHANGELOG.md) önceki geliştirme süreci de var. Otomatik kontrollerde profillerin ayrı kalması, uygulama kapanıp açıldığında kayıtların korunması ve 10.000 örnek işlemde arama sınanıyor.
 
-[Kurulum](https://github.com/TReaperTR/Vardenk) · [Kontroller](https://github.com/TReaperTR/Vardenk/actions/workflows/verify.yml) · [Ortak modüller](https://github.com/TReaperTR/Vardenk/tree/main/src/core)
+[Vardenk’i örnek işlemlerle dene](https://treapertr.github.io/Vardenk/) · [Kurulum](https://github.com/TReaperTR/Vardenk) · [Kontroller](https://github.com/TReaperTR/Vardenk/actions/workflows/verify.yml) · [Ortak modüller](https://github.com/TReaperTR/Vardenk/tree/main/src/core)
 
 ## [ReapeR Rewards](https://github.com/TReaperTR/reaper-rewards) · Günlük topluluk ödülleri
 

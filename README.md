@@ -2,7 +2,9 @@
 
 [**Türkçe**](./README.tr.md) · [Vardenk](https://github.com/TReaperTR/Vardenk) · [ReapeR Rewards](https://github.com/TReaperTR/reaper-rewards) · [Community](https://reaperguild.com/)
 
-I maintain two open-source projects. **Vardenk** helps households and shopkeepers track money on their own devices. **ReapeR Rewards** helps community developers handle daily rewards. I use ChatGPT and Codex to turn everyday scenarios into working features and tests.
+I design finance tools and game systems. I use AI to help write code and tests for situations people run into, like a shopkeeper switching between household and business accounts or a player tapping a reward button twice.
+
+I maintain two open-source projects, **Vardenk** and **ReapeR Rewards**. Both include examples you can try with fictional data.
 
 ## [Vardenk](https://github.com/TReaperTR/Vardenk) · Personal and small business finance
 
@@ -12,7 +14,7 @@ I maintain two open-source projects. **Vardenk** helps households and shopkeeper
 
 I opened the source at version 8.0.0. The [development history](https://github.com/TReaperTR/Vardenk/blob/main/CHANGELOG.md) covers the earlier private versions. The first public release includes automated checks for profile separation, saved records after a restart and search across 10,000 synthetic transactions.
 
-[English setup guide](https://github.com/TReaperTR/Vardenk/blob/main/README.en.md) · [Türkçe kılavuz](https://github.com/TReaperTR/Vardenk) · [Checks](https://github.com/TReaperTR/Vardenk/actions/workflows/verify.yml) · [Core modules](https://github.com/TReaperTR/Vardenk/tree/main/src/core)
+[Try the interactive tour in Turkish](https://treapertr.github.io/Vardenk/) · [English setup guide](https://github.com/TReaperTR/Vardenk/blob/main/README.en.md) · [Türkçe kılavuz](https://github.com/TReaperTR/Vardenk) · [Checks](https://github.com/TReaperTR/Vardenk/actions/workflows/verify.yml) · [Core modules](https://github.com/TReaperTR/Vardenk/tree/main/src/core)
 
 ## [ReapeR Rewards](https://github.com/TReaperTR/reaper-rewards) · Daily points for communities
 
