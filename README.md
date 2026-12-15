@@ -1,6 +1,6 @@
 [![TReaperTR · Systems designer. A traveller holds a lantern above a bridge at sunset.](./assets/profile-en.png)](https://reaperguild.com/)
 
-[**Türkçe**](./README.tr.md) · [Kahya Jr.](./reaper/README.md) · [ReapeR](https://reaperguild.com/) · [Roblox](#roblox) · [Vardenk](https://treapertr.github.io/Vardenk/)
+[**Türkçe**](./README.tr.md) · [Kahya Jr.](./reaper/README.md) · [ReapeR RPG](./roblox/reaper/README.md) · [Tidebound Rails](./roblox/tidebound-rails/README.md) · [Vardenk](https://treapertr.github.io/Vardenk/)
 
 I build the Discord bot and website for [ReapeR](https://reaperguild.com/hakkimizda), a Turkish anime and gaming community. Players keep the same character and progress as they move between the two. I also design two games on Roblox, an action RPG and a tower defense game.
 

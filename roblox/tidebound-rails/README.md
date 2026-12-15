@@ -16,9 +16,9 @@ Ione Vale is already on duty at Dawnshore. Runners come around the second bend a
 
 When you switch lines, **your first crew keeps defending its station**. A hero can only serve on one crew at a time. You can also take control of the Warden and join whichever crew needs you most.
 
-Here’s how two crews fared side by side in one test run.
+In one test run, both stations faced five waves. How many did each crew stop?
 
-| Station | Crew on duty | Waves stopped |
+| Station | Crew | Waves |
 | --- | --- | --- |
 | Dawnshore | Ione and Kiro | 5 / 5 |
 | Mistwharf | Rael alone | 3 / 5 |

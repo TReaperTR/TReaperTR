@@ -1,6 +1,6 @@
 [![TReaperTR · Sistem tasarımcısı. Gün batımında köprüden şehre bakan fenerli bir yolcu.](./assets/profile-tr.png)](https://reaperguild.com/)
 
-[**English**](./README.md) · [Kahya Jr.](./reaper/README.tr.md) · [ReapeR](https://reaperguild.com/) · [Roblox](#roblox) · [Vardenk](https://treapertr.github.io/Vardenk/)
+[**English**](./README.md) · [Kahya Jr.](./reaper/README.tr.md) · [ReapeR RPG](./roblox/reaper/README.tr.md) · [Tidebound Rails](./roblox/tidebound-rails/README.tr.md) · [Vardenk](https://treapertr.github.io/Vardenk/)
 
 Anime ve oyun topluluğu [ReapeR](https://reaperguild.com/hakkimizda) için Discord botu ve web sitesi geliştiriyorum. Oyuncular iki tarafta da aynı karakterle kaldıkları yerden devam edebiliyor. Ayrıca Roblox için iki oyun tasarlıyorum.
 

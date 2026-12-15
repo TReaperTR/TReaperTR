@@ -16,9 +16,9 @@ Dawnshore’da Ione Vale nöbette. İkinci virajdan hızla geçen düşmanlar ka
 
 Sen yeni hatta geçince **ilk ekibin savunmaya devam ediyor**. Bir kahraman aynı anda yalnızca bir ekipte görev alabiliyor. İstersen Warden’ı kendin yönetip en çok zorlanan ekibin yardımına koşabilirsin.
 
-Bir deneme turunda iki ekip aynı anda iki farklı istasyonu savundu.
+Bir deneme turunda iki istasyona da beşer dalga geldi. Ekipler kaçını durdurabildi?
 
-| İstasyon | Savunma ekibi | Durdurulan dalga |
+| İstasyon | Ekip | Dalga |
 | --- | --- | --- |
 | Dawnshore | Ione ve Kiro | 5 / 5 |
 | Mistwharf | Rael tek başına | 3 / 5 |
