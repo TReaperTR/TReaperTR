@@ -1,10 +1,20 @@
-[![TReaperTR · Oyun sistemleri ve topluluk araçları](./assets/profile.svg)](https://reaperguild.com/)
+[![TReaperTR · Finans uygulamaları ve oyun sistemleri](./assets/profile.svg)](https://reaperguild.com/)
 
-[**English**](./README.md)　·　[ReapeR](https://reaperguild.com/)　·　[Discord topluluğu](https://discord.com/servers/549470467522560011)
+[**English**](./README.md) · [Vardenk](https://github.com/TReaperTR/Vardenk) · [ReapeR Rewards](https://github.com/TReaperTR/reaper-rewards) · [Topluluk](https://reaperguild.com/)
 
-Oyun sistemleri tasarlıyorum. Türkçe konuşan anime ve oyun topluluğu **ReapeR** için Discord botunu ve web sitesini geliştiriyorum. Bir yandan da iki Roblox oyunu üzerinde çalışıyorum. Oyuncunun karşılaşabileceği durumları ChatGPT ve Codex yardımıyla çalışan özelliklere ve testlere dönüştürüyorum.
+İki açık kaynak projenin bakımını üstleniyorum. **Vardenk** ile ev ve dükkân bütçesini, **ReapeR Rewards** ile topluluklarda günlük ödülleri takip etmek mümkün. Günlük hayatta karşılaşılan sorunları ChatGPT ve Codex yardımıyla çalışan özelliklere ve testlere dönüştürüyorum.
 
-## Açık kaynak · [ReapeR Rewards](https://github.com/TReaperTR/reaper-rewards)
+## [Vardenk](https://github.com/TReaperTR/Vardenk) · Kişisel bütçe ve işletme kasası
+
+<img src="./assets/vardenk.svg" align="right" width="68" height="68" alt="Vardenk">
+
+**Bir esnaf ev bütçesiyle dükkânın kasasını aynı telefondan takip edebilir mi?** Vardenk bu kayıtları ayrı profillerde tutuyor. Android, masaüstü ve tarayıcıdaki ortak Türkçe arayüzle çevrimdışı harcama kaydı, Türkçe arama ve Excel'e aktarım yapılabiliyor.
+
+Kaynak kodunu 8.0.0 sürümünde açtım. [Sürüm notlarında](https://github.com/TReaperTR/Vardenk/blob/main/CHANGELOG.md) önceki geliştirme süreci de var. Otomatik kontrollerde profillerin ayrı kalması, uygulama kapanıp açıldığında kayıtların korunması ve 10.000 örnek işlemde arama sınanıyor.
+
+[Kurulum](https://github.com/TReaperTR/Vardenk) · [Kontroller](https://github.com/TReaperTR/Vardenk/actions/workflows/verify.yml) · [Ortak modüller](https://github.com/TReaperTR/Vardenk/tree/main/src/core)
+
+## [ReapeR Rewards](https://github.com/TReaperTR/reaper-rewards) · Günlük topluluk ödülleri
 
 Oyuncu Discord’da ödül durumuna baktı. Telefonundan siteyi açtı, bağlantı yavaş olduğu için düğmeye iki kez dokundu. **İkinci dokunuşta ne görmeli?**
 
@@ -20,10 +30,10 @@ Bu açık kaynak projenin bakımını ben üstleniyorum. Fikir [ReapeR’daki G�
 
 ## Oyuncular için geliştirdiklerim
 
-**[Discord botu](https://reaperguild.com/rehber/sezon)** · Oyuncular Discord üzerinden sezon ilerlemesini ve haftalık hedeflerini takip edip ödüllerini alabiliyor.
+**[Discord botu](https://reaperguild.com/rehber/sezon)** · [ReapeR topluluğu](https://discord.com/servers/549470467522560011) için geliştirdiğim botla oyuncular Discord üzerinden sezon ilerlemesini ve haftalık hedeflerini takip edip ödüllerini alabiliyor.
 
 **[Topluluk sitesi](https://reaperguild.com/hakkimizda)** · Üyeler anime keşfedebiliyor, test çözebiliyor ve oyun ilerlemesini takip edebiliyor. [Oyuncu rehberleri](https://reaperguild.com/rehber) sistemlerin nasıl çalıştığını gösteriyor.
 
 **Roblox** · İki oyun üzerinde eşzamanlı çalışıyorum. İkisi de geliştirme aşamasında.
 
-Botun, sitenin ve oyunların kaynak kodları özel depolarda. Açık kaynak araç hakkında [Türkçe veya İngilizce geri bildirim bırakabilirsin](https://github.com/TReaperTR/reaper-rewards/issues/new/choose).
+Botun, sitenin ve oyunların kaynak kodları özel depolarda. [Vardenk](https://github.com/TReaperTR/Vardenk/issues/new/choose) ve [ReapeR Rewards](https://github.com/TReaperTR/reaper-rewards/issues/new/choose) hakkında Türkçe veya İngilizce geri bildirim bırakabilirsin. Lütfen örneklerinde hayali veriler kullan.

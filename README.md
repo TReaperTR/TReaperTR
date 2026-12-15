@@ -1,10 +1,20 @@
-[![TReaperTR · Game systems and community tools](./assets/profile.svg)](https://reaperguild.com/)
+[![TReaperTR · Finance apps and game systems](./assets/profile.svg)](https://reaperguild.com/)
 
-[**Türkçe**](./README.tr.md)　·　[ReapeR](https://reaperguild.com/)　·　[Discord community](https://discord.com/servers/549470467522560011)
+[**Türkçe**](./README.tr.md) · [Vardenk](https://github.com/TReaperTR/Vardenk) · [ReapeR Rewards](https://github.com/TReaperTR/reaper-rewards) · [Community](https://reaperguild.com/)
 
-I design game systems and build the Discord bot and website for **ReapeR**, a Turkish-speaking anime and gaming community. I’m also developing two Roblox games. I use ChatGPT and Codex to turn player scenarios into working features and tests.
+I maintain two open-source projects. **Vardenk** helps households and shopkeepers track money on their own devices. **ReapeR Rewards** helps community developers handle daily rewards. I use ChatGPT and Codex to turn everyday scenarios into working features and tests.
 
-## Open source · [ReapeR Rewards](https://github.com/TReaperTR/reaper-rewards)
+## [Vardenk](https://github.com/TReaperTR/Vardenk) · Personal and small business finance
+
+<img src="./assets/vardenk.svg" align="right" width="68" height="68" alt="Vardenk">
+
+**Can someone run a shop and keep a household budget on the same phone?** Vardenk keeps those records in separate profiles. Its Turkish interface runs on Android, desktop and the web. Users can record expenses offline, search Turkish text and export spreadsheets.
+
+I opened the source at version 8.0.0. The [development history](https://github.com/TReaperTR/Vardenk/blob/main/CHANGELOG.md) covers the earlier private versions. The first public release includes automated checks for profile separation, saved records after a restart and search across 10,000 synthetic transactions.
+
+[English setup guide](https://github.com/TReaperTR/Vardenk/blob/main/README.en.md) · [Türkçe kılavuz](https://github.com/TReaperTR/Vardenk) · [Checks](https://github.com/TReaperTR/Vardenk/actions/workflows/verify.yml) · [Core modules](https://github.com/TReaperTR/Vardenk/tree/main/src/core)
+
+## [ReapeR Rewards](https://github.com/TReaperTR/reaper-rewards) · Daily points for communities
 
 A player checks Discord, opens a reward page on their phone and taps twice. **What should the second tap do?**
 
@@ -20,10 +30,10 @@ I maintain this project. It’s a new implementation inspired by [ReapeR’s dai
 
 ## What I build for players
 
-**[Discord bot](https://reaperguild.com/rehber/sezon)** · Players check season progress, follow weekly goals and collect rewards in Discord.
+**[Discord bot](https://reaperguild.com/rehber/sezon)** · I build the bot for [ReapeR](https://discord.com/servers/549470467522560011), a Turkish-speaking anime and gaming community. Players check season progress, follow weekly goals and collect rewards in Discord.
 
 **[Community website](https://reaperguild.com/hakkimizda)** · Members discover anime, take quizzes and follow their game progress on the web. The [player guides](https://reaperguild.com/rehber) explain how the systems work in Turkish.
 
 **Roblox** · I’m working on two games in parallel. Both are in development.
 
-The bot, website and game source code remain private. For questions about the public library, [open an issue in English or Turkish](https://github.com/TReaperTR/reaper-rewards/issues/new/choose).
+The bot, website and game source code remain private. I welcome feedback in English or Turkish on [Vardenk](https://github.com/TReaperTR/Vardenk/issues/new/choose) and [ReapeR Rewards](https://github.com/TReaperTR/reaper-rewards/issues/new/choose). Use fictional data in reports.
