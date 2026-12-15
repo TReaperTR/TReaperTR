@@ -1,41 +1,57 @@
-[![TReaperTR · Finans uygulamaları ve oyun sistemleri](./assets/profile.svg)](https://reaperguild.com/)
+[![TReaperTR · Sistem tasarımcısı. Gün batımında köprüden şehre bakan fenerli bir yolcu.](./assets/profile-tr.png)](https://reaperguild.com/)
 
-[**English**](./README.md) · [Vardenk](https://github.com/TReaperTR/Vardenk) · [ReapeR Rewards](https://github.com/TReaperTR/reaper-rewards) · [Topluluk](https://reaperguild.com/)
+[**English**](./README.md) · [Kahya Jr.](./reaper/README.tr.md) · [ReapeR](https://reaperguild.com/) · [Vardenk](https://treapertr.github.io/Vardenk/)
 
-Finans araçları ve oyun sistemleri tasarlıyorum. İşe, bir esnafın ev bütçesinden dükkân kasasına geçmesi ya da bir oyuncunun ödül düğmesine iki kez dokunması gibi günlük durumlardan başlıyorum. Bu senaryoları kodlarken ve test ederken yapay zekâdan yararlanıyorum.
+Anime ve oyun topluluğu [ReapeR](https://reaperguild.com/hakkimizda) için Discord botu ve web sitesi geliştiriyorum. Oyuncular iki tarafta da aynı karakterle kaldıkları yerden devam edebiliyor.
 
-İki açık kaynak projenin bakımını üstleniyorum. **Vardenk** ve **ReapeR Rewards** projelerini örnek verilerle deneyebilirsin.
+## Kahya Jr. · ReapeR’ın Discord botu
 
-## [Vardenk](https://github.com/TReaperTR/Vardenk) · Kişisel bütçe ve işletme kasası
+**İki grup aynı anda aynı zindana girerse kimin kararı geçerli olur?** Kahya Jr. her sefer için ayrı bir Discord başlığı açar. Böylece her ekip kendi sohbetini, kararlarını ve sonuçlarını tek yerde görür.
 
-<img src="./assets/vardenk.svg" align="right" width="68" height="68" alt="Vardenk">
+<a href="https://reaperguild.com/rehber/komutlar"><picture>
+  <source media="(max-width: 600px)" srcset="./assets/kahya-mobile-tr.png">
+  <img alt="ReapeR rehberinde 46 komut, 16 zindan türü, 6 karakter sınıfı ve 6 meslek." src="./assets/kahya-tr.png">
+</picture></a>
 
-**Bir esnaf ev bütçesiyle dükkânın kasasını aynı telefondan takip edebilir mi?** Vardenk bu kayıtları ayrı profillerde tutuyor. Android, masaüstü ve tarayıcıdaki ortak Türkçe arayüzle çevrimdışı harcama kaydı, Türkçe arama ve Excel'e aktarım yapılabiliyor.
-
-Kaynak kodunu 8.0.0 sürümünde açtım. [Sürüm notlarında](https://github.com/TReaperTR/Vardenk/blob/main/CHANGELOG.md) önceki geliştirme süreci de var. Otomatik kontrollerde profillerin ayrı kalması, uygulama kapanıp açıldığında kayıtların korunması ve 10.000 örnek işlemde arama sınanıyor.
-
-[Vardenk’i örnek işlemlerle dene](https://treapertr.github.io/Vardenk/) · [Kurulum](https://github.com/TReaperTR/Vardenk) · [Kontroller](https://github.com/TReaperTR/Vardenk/actions/workflows/verify.yml) · [Ortak modüller](https://github.com/TReaperTR/Vardenk/tree/main/src/core)
-
-## [ReapeR Rewards](https://github.com/TReaperTR/reaper-rewards) · Günlük topluluk ödülleri
-
-Oyuncu Discord’da ödül durumuna baktı. Telefonundan siteyi açtı, bağlantı yavaş olduğu için düğmeye iki kez dokundu. **İkinci dokunuşta ne görmeli?**
-
-Benim cevabım ilk işlemin makbuzu. Araç, her toplulukta oyuncu başına günde tek ödül kaydediyor. Daha zor bir durum da var. Gece yarısından sonra eski sekme isteği tekrarlarsa oyuncunun yeni gün için kazandığı hak korunuyor.
-
-| Deneyebileceğin şey | Ne göreceksin? |
+| Discord’da | Neler yapabilirsin? |
 | --- | --- |
-| [Türkçe denemeyi çalıştır](https://github.com/TReaperTR/reaper-rewards/blob/main/README.tr.md) | İki dokunuş, aynı makbuz ve toplam 10 puan. |
-| [Bot ve site örneğini incele](https://github.com/TReaperTR/reaper-rewards/blob/main/examples/bot-and-web.js) | Bot durumu okurken site ödülü veriyor. |
-| [Testleri incele](https://github.com/TReaperTR/reaper-rewards/blob/main/test/ledger.test.js) · [Sonuçları gör](https://github.com/TReaperTR/reaper-rewards/actions/workflows/test.yml) | Sekiz ayrı bağlantı aynı günlük ödülü eşzamanlı istiyor. |
+| [Hunter](https://reaperguild.com/rehber/rpg) | `/hunter` ile sınıfını ve ekipmanını seç. `/avlan` içindeki Canavar Defteri’nden avlarını takip et. |
+| [Arena](https://reaperguild.com/rehber/arena) ve [Kule](https://reaperguild.com/rehber/kule) | Düelloya çık, 2’ye 2 maçlara katıl veya Hiçlik Kulesi’nin 20 katında rotanı seç. |
+| [Klanlar](https://reaperguild.com/rehber/klanlar) | Klan kur, bina geliştir, kervanlara katıl ve Kadim Harita’da bölgeler için yarış. |
+| [Üretim](https://reaperguild.com/rehber/meslekler) ve [pazar](https://reaperguild.com/rehber/pazar) | Malzeme topla, alım ilanı ver, açık artırmaya katıl veya onay veren bir oyuncuya eşya gönder. |
+| [Sosyal oyunlar](https://reaperguild.com/rehber/vampir) | `/tahmin-et` ile görselden anime, karakter, film veya dizi bul. Sesli odada Vampir Köylü oyna. |
+| [Topluluk](https://reaperguild.com/rehber/komutlar) | Özel oda kur, sesli sohbet süreni gör veya sorun bildir. Yetkililer etkinlik, yoklama ve moderasyonu yönetir. |
 
-Bu açık kaynak projenin bakımını ben üstleniyorum. Fikir [ReapeR’daki Günün Mührü](https://reaperguild.com/rehber/gunun-muhru) sisteminden doğdu. Buradaki yeni uygulama topluluktan bağımsız çalışıyor ve örnek veriler kullanıyor.
+**[Kahya Jr. nasıl çalışıyor?](./reaper/README.tr.md)** · [46 komutun tamamı](https://reaperguild.com/rehber/komutlar) · [Oyuncu rehberleri](https://reaperguild.com/rehber)
 
-## Oyuncular için geliştirdiklerim
+## ReapeR’ın web tarafı
 
-**[Discord botu](https://reaperguild.com/rehber/sezon)** · [ReapeR topluluğu](https://discord.com/servers/549470467522560011) için geliştirdiğim botla oyuncular Discord üzerinden sezon ilerlemesini ve haftalık hedeflerini takip edip ödüllerini alabiliyor.
+[Zindan lobisini](https://reaperguild.com/rehber/zindan) sitede kurup Discord’da sefere çıkabilirsin. Botta TypeScript ve discord.js, sitede Next.js kullanıyorum. İkisi de PostgreSQL’deki ortak oyuncu kayıtlarına erişiyor.
 
-**[Topluluk sitesi](https://reaperguild.com/hakkimizda)** · Üyeler anime keşfedebiliyor, test çözebiliyor ve oyun ilerlemesini takip edebiliyor. [Oyuncu rehberleri](https://reaperguild.com/rehber) sistemlerin nasıl çalıştığını gösteriyor.
+Oyun dışında üyeler [anime ve manga listeleri](https://reaperguild.com/rehber/anime-takibi) tutuyor, [akışta](https://reaperguild.com/rehber/sosyal-akis) önerilerini paylaşıyor, [sıralama listeleri](https://reaperguild.com/rehber/araclar) hazırlıyor ve [test çözüyor](https://reaperguild.com/rehber/quiz).
 
-**Roblox** · İki oyun üzerinde eşzamanlı çalışıyorum. İkisi de geliştirme aşamasında.
+## Açık kaynak projelerim
 
-Botun, sitenin ve oyunların kaynak kodları özel depolarda. [Vardenk](https://github.com/TReaperTR/Vardenk/issues/new/choose) ve [ReapeR Rewards](https://github.com/TReaperTR/reaper-rewards/issues/new/choose) hakkında Türkçe veya İngilizce geri bildirim bırakabilirsin. Lütfen örneklerinde hayali veriler kullan.
+### [Vardenk](https://github.com/TReaperTR/Vardenk)
+
+<img align="right" width="94" alt="Üst katı ev olan bir dükkân" src="./assets/shop.png">
+
+Bir esnafın ev bütçesiyle dükkân kasasını aynı telefonda ayrı tutabilmesi için geliştirdiğim Türkçe bütçe uygulaması. Kayıtlar cihazda kalır. Android, masaüstü ve tarayıcıda çevrimdışı işlem girebilir, Türkçe arama yapabilir ve kayıtlarını Excel’e aktarabilirsin.
+
+Kaynak kodunu [8.0.0 sürümünde](https://github.com/TReaperTR/Vardenk/blob/main/CHANGELOG.md) açtım. Testlerde iki profilin ayrı kalmasını, yeniden başlatınca kayıtların korunmasını ve 10.000 örnek işlemde aramayı kontrol ediyorum.
+
+[Örnek alışveriş ve satış yap](https://treapertr.github.io/Vardenk/) · [Kurulum](https://github.com/TReaperTR/Vardenk#readme) · [Otomatik kontroller](https://github.com/TReaperTR/Vardenk/actions/workflows/verify.yml)
+
+### [ReapeR Rewards](https://github.com/TReaperTR/reaper-rewards)
+
+<img align="right" width="94" alt="Üzerinde onay işareti olan bir ödül sandığı" src="./assets/rewards.png">
+
+ReapeR’daki [günlük ödül](https://reaperguild.com/rehber/gunun-muhru) fikrinden yola çıkarak yazdığım bağımsız bir Node.js ve SQLite kütüphanesi. Oyuncu düğmeye iki kez dokunursa iki işlemde de aynı makbuzu görür. Puanı yalnızca bir kez artar. Gece yarısından sonra eski bir isteği tekrarlamak yeni günün hakkını tüketmez.
+
+[Türkçe deneme](https://github.com/TReaperTR/reaper-rewards/blob/main/README.tr.md) · [Bot ve web örneği](https://github.com/TReaperTR/reaper-rewards/blob/main/examples/bot-and-web.js) · [Eşzamanlı istek testleri](https://github.com/TReaperTR/reaper-rewards/blob/main/test/ledger.test.js)
+
+---
+
+Ayrıca iki **Roblox** oyunu geliştiriyorum. Oyunların, Kahya Jr.’ın ve topluluk sitesinin kaynak kodları özel. Kod ve test yazarken yapay zekâdan yararlanıyorum.
+
+[Vardenk](https://github.com/TReaperTR/Vardenk/issues/new/choose) ve [ReapeR Rewards](https://github.com/TReaperTR/reaper-rewards/issues/new/choose) için Türkçe veya İngilizce geri bildirim bırakabilirsin. Örneklerde lütfen örnek veriler kullan.

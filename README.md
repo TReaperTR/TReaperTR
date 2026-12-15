@@ -1,41 +1,57 @@
-[![TReaperTR · Finance apps and game systems](./assets/profile.svg)](https://reaperguild.com/)
+[![TReaperTR · Systems designer. A traveller holds a lantern above a bridge at sunset.](./assets/profile-en.png)](https://reaperguild.com/)
 
-[**Türkçe**](./README.tr.md) · [Vardenk](https://github.com/TReaperTR/Vardenk) · [ReapeR Rewards](https://github.com/TReaperTR/reaper-rewards) · [Community](https://reaperguild.com/)
+[**Türkçe**](./README.tr.md) · [Kahya Jr.](./reaper/README.md) · [ReapeR](https://reaperguild.com/) · [Vardenk](https://treapertr.github.io/Vardenk/)
 
-I design finance tools and game systems. I use AI to help write code and tests for situations people run into, like a shopkeeper switching between household and business accounts or a player tapping a reward button twice.
+I build the Discord bot and website for [ReapeR](https://reaperguild.com/hakkimizda), a Turkish anime and gaming community. Players keep the same character and progress as they move between the two.
 
-I maintain two open-source projects, **Vardenk** and **ReapeR Rewards**. Both include examples you can try with fictional data.
+## Kahya Jr. · ReapeR’s Discord bot
 
-## [Vardenk](https://github.com/TReaperTR/Vardenk) · Personal and small business finance
+**If two parties enter the same dungeon, whose decision counts?** Kahya Jr. opens a Discord thread for each expedition. The party’s chat, encounters, choices and results stay together. The other group can take a completely different route.
 
-<img src="./assets/vardenk.svg" align="right" width="68" height="68" alt="Vardenk">
+<a href="https://reaperguild.com/rehber/komutlar"><picture>
+  <source media="(max-width: 600px)" srcset="./assets/kahya-mobile-en.png">
+  <img alt="The ReapeR guide covers 46 commands, 16 dungeon types, 6 character classes and 6 professions." src="./assets/kahya-en.png">
+</picture></a>
 
-**Can someone run a shop and keep a household budget on the same phone?** Vardenk keeps those records in separate profiles. Its Turkish interface runs on Android, desktop and the web. Users can record expenses offline, search Turkish text and export spreadsheets.
-
-I opened the source at version 8.0.0. The [development history](https://github.com/TReaperTR/Vardenk/blob/main/CHANGELOG.md) covers the earlier private versions. The first public release includes automated checks for profile separation, saved records after a restart and search across 10,000 synthetic transactions.
-
-[Try the interactive tour in Turkish](https://treapertr.github.io/Vardenk/) · [English setup guide](https://github.com/TReaperTR/Vardenk/blob/main/README.en.md) · [Türkçe kılavuz](https://github.com/TReaperTR/Vardenk) · [Checks](https://github.com/TReaperTR/Vardenk/actions/workflows/verify.yml) · [Core modules](https://github.com/TReaperTR/Vardenk/tree/main/src/core)
-
-## [ReapeR Rewards](https://github.com/TReaperTR/reaper-rewards) · Daily points for communities
-
-A player checks Discord, opens a reward page on their phone and taps twice. **What should the second tap do?**
-
-My answer is to show the original receipt. The open-source library stores one daily grant per player and community. It also handles a trickier case. When an old tab retries after midnight, the player keeps the new day’s reward.
-
-| Try it | What to look for |
+| Inside Discord | What players and staff can do |
 | --- | --- |
-| [Run the bilingual demo](https://github.com/TReaperTR/reaper-rewards#try-it-in-a-minute) | Two requests, one receipt and a total of 10 points. |
-| [Read the integration example](https://github.com/TReaperTR/reaper-rewards/blob/main/examples/bot-and-web.js) | A bot reads the status while a web session claims the reward. |
-| [Inspect the tests](https://github.com/TReaperTR/reaper-rewards/blob/main/test/ledger.test.js) · [View runs](https://github.com/TReaperTR/reaper-rewards/actions/workflows/test.yml) | Eight connections compete for the same stamp in one SQLite file. |
+| [Hunter](https://reaperguild.com/rehber/rpg) | Pick a class and gear in `/hunter`. Track your hunts in the `/avlan` bestiary. |
+| [Arena](https://reaperguild.com/rehber/arena) and [Tower](https://reaperguild.com/rehber/kule) | Duel, team up for 2v2, or choose a route through the 20 floors of Hiçlik Kulesi. |
+| [Clans](https://reaperguild.com/rehber/klanlar) | Start a clan, upgrade buildings, join caravans and compete for territory on the Ancient Map. |
+| [Crafting](https://reaperguild.com/rehber/meslekler) and [trade](https://reaperguild.com/rehber/pazar) | Gather materials, post buy orders, bid in auctions or send items with the recipient’s approval. |
+| [Party games](https://reaperguild.com/rehber/vampir) | Guess the anime, character, film or series in `/tahmin-et`, or play Vampir Köylü in voice chat. |
+| [Community](https://reaperguild.com/rehber/komutlar) | Members manage rooms and report issues. Staff run events, take attendance and moderate the server. |
 
-I maintain this project. It’s a new implementation inspired by [ReapeR’s daily stamp](https://reaperguild.com/rehber/gunun-muhru). The public package uses fictional data and runs independently of the community.
+**[Explore Kahya Jr. in detail](./reaper/README.md)** · [All 46 commands](https://reaperguild.com/rehber/komutlar) · [Player guides in Turkish](https://reaperguild.com/rehber)
 
-## What I build for players
+## ReapeR on the web
 
-**[Discord bot](https://reaperguild.com/rehber/sezon)** · I build the bot for [ReapeR](https://discord.com/servers/549470467522560011), a Turkish-speaking anime and gaming community. Players check season progress, follow weekly goals and collect rewards in Discord.
+A party can form a [dungeon lobby](https://reaperguild.com/rehber/zindan) on the website and start its run in Discord. I use TypeScript and discord.js for the bot and Next.js for the site. Both use the same player records in PostgreSQL.
 
-**[Community website](https://reaperguild.com/hakkimizda)** · Members discover anime, take quizzes and follow their game progress on the web. The [player guides](https://reaperguild.com/rehber) explain how the systems work in Turkish.
+Away from the game, members [track anime and manga](https://reaperguild.com/rehber/anime-takibi), [share recommendations](https://reaperguild.com/rehber/sosyal-akis), [build tier lists](https://reaperguild.com/rehber/araclar) and [take quizzes](https://reaperguild.com/rehber/quiz).
 
-**Roblox** · I’m working on two games in parallel. Both are in development.
+## Open source
 
-The bot, website and game source code remain private. I welcome feedback in English or Turkish on [Vardenk](https://github.com/TReaperTR/Vardenk/issues/new/choose) and [ReapeR Rewards](https://github.com/TReaperTR/reaper-rewards/issues/new/choose). Use fictional data in reports.
+### [Vardenk](https://github.com/TReaperTR/Vardenk)
+
+<img align="right" width="94" alt="A home above a small shop" src="./assets/shop.png">
+
+I built Vardenk for shopkeepers who manage a household budget and a cash register on one phone. Records stay on the device, with separate profiles for home and work. The Turkish app supports offline entries, Turkish text search and spreadsheet export on Android, desktop and the web.
+
+I opened the source at [version 8.0.0](https://github.com/TReaperTR/Vardenk/blob/main/CHANGELOG.md). Tests cover profile separation, saved records after a restart and search across 10,000 synthetic transactions.
+
+[Try a purchase and a sale](https://treapertr.github.io/Vardenk/) · [Setup in English](https://github.com/TReaperTR/Vardenk/blob/main/README.en.md) · [Automated checks](https://github.com/TReaperTR/Vardenk/actions/workflows/verify.yml)
+
+### [ReapeR Rewards](https://github.com/TReaperTR/reaper-rewards)
+
+<img align="right" width="94" alt="A reward chest with one stamped coin" src="./assets/rewards.png">
+
+A standalone Node.js and SQLite library I wrote around one idea from [ReapeR’s daily rewards](https://reaperguild.com/rehber/gunun-muhru). Tap twice and both requests return the same receipt. Points are added once. Retrying yesterday’s request after midnight leaves today’s reward available.
+
+[Run the bilingual demo](https://github.com/TReaperTR/reaper-rewards#try-it-in-a-minute) · [Bot and web example](https://github.com/TReaperTR/reaper-rewards/blob/main/examples/bot-and-web.js) · [Concurrency tests](https://github.com/TReaperTR/reaper-rewards/blob/main/test/ledger.test.js)
+
+---
+
+I’m also developing two **Roblox** games. The games, Kahya Jr. and the community website have private source code. I use AI to help write code and tests.
+
+Feedback in English or Turkish is welcome on [Vardenk](https://github.com/TReaperTR/Vardenk/issues/new/choose) and [ReapeR Rewards](https://github.com/TReaperTR/reaper-rewards/issues/new/choose). Please use fictional data in examples.
