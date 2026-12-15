@@ -1,8 +1,8 @@
 [![TReaperTR · Sistem tasarımcısı. Gün batımında köprüden şehre bakan fenerli bir yolcu.](./assets/profile-tr.png)](https://reaperguild.com/)
 
-[**English**](./README.md) · [Kahya Jr.](./reaper/README.tr.md) · [ReapeR](https://reaperguild.com/) · [Vardenk](https://treapertr.github.io/Vardenk/)
+[**English**](./README.md) · [Kahya Jr.](./reaper/README.tr.md) · [ReapeR](https://reaperguild.com/) · [Roblox](#roblox) · [Vardenk](https://treapertr.github.io/Vardenk/)
 
-Anime ve oyun topluluğu [ReapeR](https://reaperguild.com/hakkimizda) için Discord botu ve web sitesi geliştiriyorum. Oyuncular iki tarafta da aynı karakterle kaldıkları yerden devam edebiliyor.
+Anime ve oyun topluluğu [ReapeR](https://reaperguild.com/hakkimizda) için Discord botu ve web sitesi geliştiriyorum. Oyuncular iki tarafta da aynı karakterle kaldıkları yerden devam edebiliyor. Ayrıca Roblox için iki oyun tasarlıyorum.
 
 ## Kahya Jr. · ReapeR’ın Discord botu
 
@@ -27,6 +27,26 @@ Anime ve oyun topluluğu [ReapeR](https://reaperguild.com/hakkimizda) için Disc
 
 Oyun dışında üyeler [anime ve manga listeleri](https://reaperguild.com/rehber/anime-takibi) tutuyor, [akışta](https://reaperguild.com/rehber/sosyal-akis) önerilerini paylaşıyor, [sıralama listeleri](https://reaperguild.com/rehber/araclar) hazırlıyor ve [test çözüyor](https://reaperguild.com/rehber/quiz).
 
+## Roblox
+
+Oyunları Türkçe ve İngilizce hazırlıyorum. Henüz herkese açık bir sürüm yok. Bir kapağa dokunarak oyunun hikâyesini ve nasıl oynandığını keşfedebilirsin.
+
+[![ReapeR tanıtım çizimi. Limanda bir maceracı, havada süzülen Fener’le birlikte zindan kapısına yaklaşıyor.](./assets/reaper-harbor.png)](./roblox/reaper/README.tr.md)
+
+**[ReapeR](./roblox/reaper/README.tr.md) · Aksiyon ağırlıklı rol yapma oyunu**
+
+İki kısa vuruş, ardından bir uzun. Fener bu sesi tanıyor. Kayıp demirci Borak, Kemik Mahzeni’nden yardım istiyor. Tek başına ya da arkadaşlarınla izini sür. Kurtardığın ustalar limana döndükçe atölyeler yeniden açılıyor.
+
+[İlk kurtarma görevini ve altı sınıfı keşfet →](./roblox/reaper/README.tr.md)
+
+[![Tidebound Rails tanıtım çizimi. Gece yarısı ışıkları yanan bir tren, deniz üzerindeki kemerli köprüden geçiyor.](./assets/tidebound-rails.png)](./roblox/tidebound-rails/README.tr.md)
+
+**[Tidebound Rails](./roblox/tidebound-rails/README.tr.md) · Tek oyunculu kule savunma oyunu**
+
+On iki yıldır kayıp olan tren gece yarısı geri dönüyor. İçinde sana ait, yarın tarihli bir bilet var. Trenin izini sürerken geride bıraktığın ekipler istasyonlarını savunmaya devam ediyor. En iyi kahramanını yanına alırsan ilk hattı kim koruyacak?
+
+[İlk iki ekibi tanı ve yol ayrımına göz at →](./roblox/tidebound-rails/README.tr.md)
+
 ## Açık kaynak projelerim
 
 ### [Vardenk](https://github.com/TReaperTR/Vardenk)
@@ -49,6 +69,6 @@ ReapeR’daki [günlük ödül](https://reaperguild.com/rehber/gunun-muhru) fikr
 
 ---
 
-Ayrıca iki **Roblox** oyunu geliştiriyorum. Oyunların, Kahya Jr.’ın ve topluluk sitesinin kaynak kodları özel. Kod ve test yazarken yapay zekâdan yararlanıyorum.
+Roblox oyunlarının, Kahya Jr.’ın ve topluluk sitesinin kaynak kodları özel. Kod ve test yazarken yapay zekâdan yararlanıyorum.
 
 [Vardenk](https://github.com/TReaperTR/Vardenk/issues/new/choose) ve [ReapeR Rewards](https://github.com/TReaperTR/reaper-rewards/issues/new/choose) için Türkçe veya İngilizce geri bildirim bırakabilirsin. Örneklerde lütfen örnek veriler kullan.

@@ -1,8 +1,8 @@
 [![TReaperTR · Systems designer. A traveller holds a lantern above a bridge at sunset.](./assets/profile-en.png)](https://reaperguild.com/)
 
-[**Türkçe**](./README.tr.md) · [Kahya Jr.](./reaper/README.md) · [ReapeR](https://reaperguild.com/) · [Vardenk](https://treapertr.github.io/Vardenk/)
+[**Türkçe**](./README.tr.md) · [Kahya Jr.](./reaper/README.md) · [ReapeR](https://reaperguild.com/) · [Roblox](#roblox) · [Vardenk](https://treapertr.github.io/Vardenk/)
 
-I build the Discord bot and website for [ReapeR](https://reaperguild.com/hakkimizda), a Turkish anime and gaming community. Players keep the same character and progress as they move between the two.
+I build the Discord bot and website for [ReapeR](https://reaperguild.com/hakkimizda), a Turkish anime and gaming community. Players keep the same character and progress as they move between the two. I also design two games on Roblox, an action RPG and a tower defense game.
 
 ## Kahya Jr. · ReapeR’s Discord bot
 
@@ -27,6 +27,26 @@ A party can form a [dungeon lobby](https://reaperguild.com/rehber/zindan) on the
 
 Away from the game, members [track anime and manga](https://reaperguild.com/rehber/anime-takibi), [share recommendations](https://reaperguild.com/rehber/sosyal-akis), [build tier lists](https://reaperguild.com/rehber/araclar) and [take quizzes](https://reaperguild.com/rehber/quiz).
 
+## Roblox
+
+I’m designing both games in English and Turkish. Neither is open to the public yet. Select a cover to explore the game.
+
+[![ReapeR cover illustration. A traveller follows a floating lantern toward a dungeon gate by the harbor.](./assets/reaper-harbor.png)](./roblox/reaper/README.md)
+
+**[ReapeR](./roblox/reaper/README.md) · 3D action RPG**
+
+Two quick taps, then one long ring. Beacon knows that sound. Borak, the missing blacksmith, is calling for help from the Bone Crypt. Track him down solo or with friends. As the missing craftspeople return to the harbor, their workshops reopen.
+
+[Explore the first rescue and six character classes →](./roblox/reaper/README.md)
+
+[![Tidebound Rails cover illustration. A train with glowing windows crosses a viaduct over the sea at midnight.](./assets/tidebound-rails.png)](./roblox/tidebound-rails/README.md)
+
+**[Tidebound Rails](./roblox/tidebound-rails/README.md) · Single-player tower defense**
+
+A train missing for twelve years returns at midnight. A ticket on board bears your name and tomorrow’s date. As you follow the train, each crew you leave behind keeps defending its station. If you take your best hero with you, who holds the first line?
+
+[Meet the first two crews and explore the junction →](./roblox/tidebound-rails/README.md)
+
 ## Open source
 
 ### [Vardenk](https://github.com/TReaperTR/Vardenk)
@@ -49,6 +69,6 @@ A standalone Node.js and SQLite library I wrote around one idea from [ReapeR’s
 
 ---
 
-I’m also developing two **Roblox** games. The games, Kahya Jr. and the community website have private source code. I use AI to help write code and tests.
+The Roblox games, Kahya Jr. and the community website have private source code. I use AI to help write code and tests.
 
 Feedback in English or Turkish is welcome on [Vardenk](https://github.com/TReaperTR/Vardenk/issues/new/choose) and [ReapeR Rewards](https://github.com/TReaperTR/reaper-rewards/issues/new/choose). Please use fictional data in examples.
