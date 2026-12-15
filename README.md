@@ -8,10 +8,7 @@ I build the Discord bot and website for [ReapeR](https://reaperguild.com/hakkimi
 
 **If two parties enter the same dungeon, whose decision counts?** Kahya Jr. opens a Discord thread for each expedition. The party’s chat, encounters, choices and results stay together. The other group can take a completely different route.
 
-<a href="https://reaperguild.com/rehber/komutlar"><picture>
-  <source media="(max-width: 600px)" srcset="./assets/kahya-mobile-en.png">
-  <img alt="The ReapeR guide covers 46 commands, 16 dungeon types, 6 character classes and 6 professions." src="./assets/kahya-en.png">
-</picture></a>
+<a href="https://reaperguild.com/rehber/komutlar"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/TReaperTR/TReaperTR/main/assets/kahya-mobile-en.png"><img alt="The ReapeR guide covers 46 commands, 16 dungeon types, 6 character classes and 6 professions." src="./assets/kahya-en.png"></picture></a>
 
 | Inside Discord | What players and staff can do |
 | --- | --- |

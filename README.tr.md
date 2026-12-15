@@ -8,10 +8,7 @@ Anime ve oyun topluluğu [ReapeR](https://reaperguild.com/hakkimizda) için Disc
 
 **İki grup aynı anda aynı zindana girerse kimin kararı geçerli olur?** Kahya Jr. her sefer için ayrı bir Discord başlığı açar. Böylece her ekip kendi sohbetini, kararlarını ve sonuçlarını tek yerde görür.
 
-<a href="https://reaperguild.com/rehber/komutlar"><picture>
-  <source media="(max-width: 600px)" srcset="./assets/kahya-mobile-tr.png">
-  <img alt="ReapeR rehberinde 46 komut, 16 zindan türü, 6 karakter sınıfı ve 6 meslek." src="./assets/kahya-tr.png">
-</picture></a>
+<a href="https://reaperguild.com/rehber/komutlar"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/TReaperTR/TReaperTR/main/assets/kahya-mobile-tr.png"><img alt="ReapeR rehberinde 46 komut, 16 zindan türü, 6 karakter sınıfı ve 6 meslek." src="./assets/kahya-tr.png"></picture></a>
 
 | Discord’da | Neler yapabilirsin? |
 | --- | --- |
