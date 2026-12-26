@@ -53,11 +53,11 @@ On iki yıldır kayıp olan tren gece yarısı geri dönüyor. İçinde sana ait
 
 <img align="right" width="94" alt="Geometrik A oynatma prizmalı AetherPlayer uygulama simgesi" src="./assets/aether-player.png">
 
-Stremio hesabı veya ücretli Debrid servisi gerekmeden film ve dizi izlemek için geliştirdiğim hızlı ve hafif bir Windows masaüstü uygulaması. Uygulama içinden resmi ve topluluk eklentilerini tek tıkla kurabilir, beş yedek kaynaklı akıllı oynatma ve yüzen mini oynatıcıyla kesintisiz izleyebilir, yerel altyazı ekleyip canlı senkronlayabilir, İngilizce altyazıları yapay zekâyla saniyeler içinde doğal Türkçeye çevirebilir ve yeni sürümleri uygulama içinden tek tıkla indirebilirsin.
+Stremio hesabı, manuel kurulum veya ücretli Debrid servisi gerekmeden film ve dizi izlemek için geliştirdiğim hızlı Windows masaüstü uygulaması. İndirip çalıştırdığında sekiz ücretsiz eklenti hazır gelir, eksik video ve akış motorları otomatik kurulur, tarayıcıdaki `stremio://` eklenti linkleri doğrudan uygulamada açılır, altyazılar canlı senkronlanır veya yapay zekâyla doğal Türkçeye çevrilir ve yeni sürümler arka planda hazırlanıp tek tıkla güncellenir.
 
-[0.5.0 sürümünde](https://github.com/TReaperTR/aether-player/releases/tag/v0.5.0) taşınabilir Windows uygulaması olarak yayınlandı. İstersen misafir olarak başlangıç paketini tek tıkla kurup hemen izleyebilir, istersen Stremio hesabını bağlayabilirsin.
+[0.6.0 sürümünde](https://github.com/TReaperTR/aether-player/releases/tag/v0.6.0) taşınabilir Windows uygulaması olarak yayınlandı. İstersen misafir olarak başlangıç paketini tek tıkla kurup hemen izleyebilir, istersen Stremio hesabını bağlayabilirsin.
 
-[v0.5.0’ı indir](https://github.com/TReaperTR/aether-player/releases/tag/v0.5.0) · [Ekran görüntüleri ve özellikler](https://github.com/TReaperTR/aether-player#screenshots) · [Değişiklik günlüğü](https://github.com/TReaperTR/aether-player/blob/main/CHANGELOG.md)
+[v0.6.0’ı indir](https://github.com/TReaperTR/aether-player/releases/tag/v0.6.0) · [Ekran görüntüleri ve özellikler](https://github.com/TReaperTR/aether-player#screenshots) · [Değişiklik günlüğü](https://github.com/TReaperTR/aether-player/blob/main/CHANGELOG.md)
 
 ### [Vardenk](https://github.com/TReaperTR/Vardenk)
 

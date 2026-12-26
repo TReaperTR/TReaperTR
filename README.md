@@ -53,11 +53,11 @@ A train missing for twelve years returns at midnight. A ticket on board bears yo
 
 <img align="right" width="94" alt="AetherPlayer obsidian squircle icon with a geometric A play prism" src="./assets/aether-player.png">
 
-A fast, lightweight Windows desktop app I built for watching movies and series with Stremio — no Stremio account or paid Debrid service required. Browse official and community addons right inside the app, pick the fastest free streams with five-source automatic backup, watch in a borderless cinema player or floating Picture-in-Picture mini-player, import or live-sync subtitles, translate English subtitles into natural Turkish with AI, and update in one click from GitHub.
+A fast, zero-setup Windows desktop app I built for watching movies and series with Stremio — no Stremio account, manual downloads, or paid Debrid service required. Unzip and play: eight verified free addons come ready out of the box, missing video and streaming engines install automatically, browser `stremio://` addon links open straight inside the app, subtitles sync or translate into natural Turkish with AI, and new releases pre-stage in the background for instant restarts.
 
-Available as a portable Windows download at [version 0.5.0](https://github.com/TReaperTR/aether-player/releases/tag/v0.5.0). Browse immediately as a guest, install the starter addon pack in one click, or connect your Stremio account anytime.
+Available as a portable Windows download at [version 0.6.0](https://github.com/TReaperTR/aether-player/releases/tag/v0.6.0). Browse immediately as a guest, install the starter addon pack in one click, or connect your Stremio account anytime.
 
-[Download v0.5.0](https://github.com/TReaperTR/aether-player/releases/tag/v0.5.0) · [Screenshots & features](https://github.com/TReaperTR/aether-player#screenshots) · [Changelog](https://github.com/TReaperTR/aether-player/blob/main/CHANGELOG.md)
+[Download v0.6.0](https://github.com/TReaperTR/aether-player/releases/tag/v0.6.0) · [Screenshots & features](https://github.com/TReaperTR/aether-player#screenshots) · [Changelog](https://github.com/TReaperTR/aether-player/blob/main/CHANGELOG.md)
 
 ### [Vardenk](https://github.com/TReaperTR/Vardenk)
 
