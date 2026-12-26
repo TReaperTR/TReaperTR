@@ -53,11 +53,11 @@ On iki yıldır kayıp olan tren gece yarısı geri dönüyor. İçinde sana ait
 
 <img align="right" width="94" alt="Geometrik A oynatma prizmalı AetherPlayer uygulama simgesi" src="./assets/aether-player.png">
 
-Stremio için Rust, GPUI (Direct3D 11) ve dinamik `libmpv` ile geliştirdiğim yerel Windows masaüstü sinema oynatıcısı. Tarayıcı katmanı olmadan donanım hızlandırmalı video ve yerleşik GLSL shader’ları çerçevesiz bir arayüzün altında doğrudan oynatır; Stremio bulut eşitlemesi, dizi yayın takvimi, tıklanabilir oyuncu filmografisi, yerel zevk önerileri ve bağlam korumalı yapay zekâ altyazı çevirisi sunar.
+Stremio ile film ve dizi izlemek için geliştirdiğim hızlı ve hafif bir Windows masaüstü uygulaması. Anında açılır, ücretli Debrid servisine gerek kalmadan en hızlı ücretsiz kaynakları öne çıkarır ve çerçevesiz bir sinema oynatıcısında akıcı izleme sunar. Stremio kütüphaneni eşitleyebilir, takip ettiğin dizilerin yeni bölümlerini yayın takviminden izleyebilir, oyuncuların diğer yapımlarına bakabilir ve İngilizce altyazıları yapay zekâyla doğal Türkçeye çevirebilirsin.
 
-[0.2.0 sürümünde](https://github.com/TReaperTR/aether-player/releases/tag/v0.2.0) tek başına taşınabilir Windows uygulaması olarak yayınlandı. Otomatik kontroller çevrimdışı mantığı, gizlilik kurallarını ve Windows MSVC derlemesini doğruluyor.
+[0.3.0 sürümünde](https://github.com/TReaperTR/aether-player/releases/tag/v0.3.0) taşınabilir Windows uygulaması olarak yayınlandı. İstersen misafir olarak hemen göz atabilir, istersen tek tıkla Stremio hesabını bağlayabilirsin.
 
-[v0.2.0’ı indir](https://github.com/TReaperTR/aether-player/releases/tag/v0.2.0) · [Değişiklik günlüğü](https://github.com/TReaperTR/aether-player/blob/main/CHANGELOG.md) · [Otomatik kontroller](https://github.com/TReaperTR/aether-player/actions/workflows/ci.yml)
+[v0.3.0’ı indir](https://github.com/TReaperTR/aether-player/releases/tag/v0.3.0) · [Ekran görüntüleri ve özellikler](https://github.com/TReaperTR/aether-player#screenshots) · [Değişiklik günlüğü](https://github.com/TReaperTR/aether-player/blob/main/CHANGELOG.md)
 
 ### [Vardenk](https://github.com/TReaperTR/Vardenk)
 
