@@ -1,6 +1,6 @@
 [![TReaperTR · Sistem tasarımcısı. Gün batımında köprüden şehre bakan fenerli bir yolcu.](./assets/profile-tr.png)](https://reaperguild.com/)
 
-[**English**](./README.md) · [Kahya Jr.](./reaper/README.tr.md) · [ReapeR RPG](./roblox/reaper/README.tr.md) · [Tidebound Rails](./roblox/tidebound-rails/README.tr.md) · [Vardenk](https://treapertr.github.io/Vardenk/)
+[**English**](./README.md) · [Kahya Jr.](./reaper/README.tr.md) · [ReapeR RPG](./roblox/reaper/README.tr.md) · [Tidebound Rails](./roblox/tidebound-rails/README.tr.md) · [AetherPlayer](https://github.com/TReaperTR/aether-player) · [Vardenk](https://treapertr.github.io/Vardenk/)
 
 Anime ve oyun topluluğu [ReapeR](https://reaperguild.com/hakkimizda) için Discord botu ve web sitesi geliştiriyorum. Oyuncular iki tarafta da aynı karakterle kaldıkları yerden devam edebiliyor. Ayrıca Roblox için iki oyun tasarlıyorum.
 
@@ -49,6 +49,16 @@ On iki yıldır kayıp olan tren gece yarısı geri dönüyor. İçinde sana ait
 
 ## Açık kaynak projelerim
 
+### [AetherPlayer](https://github.com/TReaperTR/aether-player)
+
+<img align="right" width="94" alt="Geometrik A oynatma prizmalı AetherPlayer uygulama simgesi" src="./assets/aether-player.png">
+
+Stremio için Rust, GPUI (Direct3D 11) ve dinamik `libmpv` ile geliştirdiğim yerel Windows masaüstü sinema oynatıcısı. Tarayıcı katmanı olmadan donanım hızlandırmalı video ve yerleşik GLSL shader’ları çerçevesiz bir arayüzün altında doğrudan oynatır; Stremio bulut eşitlemesi, dizi yayın takvimi, tıklanabilir oyuncu filmografisi, yerel zevk önerileri ve bağlam korumalı yapay zekâ altyazı çevirisi sunar.
+
+[0.2.0 sürümünde](https://github.com/TReaperTR/aether-player/releases/tag/v0.2.0) tek başına taşınabilir Windows uygulaması olarak yayınlandı. Otomatik kontroller çevrimdışı mantığı, gizlilik kurallarını ve Windows MSVC derlemesini doğruluyor.
+
+[v0.2.0’ı indir](https://github.com/TReaperTR/aether-player/releases/tag/v0.2.0) · [Değişiklik günlüğü](https://github.com/TReaperTR/aether-player/blob/main/CHANGELOG.md) · [Otomatik kontroller](https://github.com/TReaperTR/aether-player/actions/workflows/ci.yml)
+
 ### [Vardenk](https://github.com/TReaperTR/Vardenk)
 
 <img align="right" width="94" alt="Üst katı ev olan bir dükkân" src="./assets/shop.png">
@@ -71,4 +81,4 @@ ReapeR’daki [günlük ödül](https://reaperguild.com/rehber/gunun-muhru) fikr
 
 Roblox oyunlarının, Kahya Jr.’ın ve topluluk sitesinin kaynak kodları özel. Kod ve test yazarken yapay zekâdan yararlanıyorum.
 
-[Vardenk](https://github.com/TReaperTR/Vardenk/issues/new/choose) ve [ReapeR Rewards](https://github.com/TReaperTR/reaper-rewards/issues/new/choose) için Türkçe veya İngilizce geri bildirim bırakabilirsin. Örneklerde lütfen örnek veriler kullan.
+[AetherPlayer](https://github.com/TReaperTR/aether-player/issues/new), [Vardenk](https://github.com/TReaperTR/Vardenk/issues/new/choose) ve [ReapeR Rewards](https://github.com/TReaperTR/reaper-rewards/issues/new/choose) için Türkçe veya İngilizce geri bildirim bırakabilirsin. Örneklerde lütfen örnek veriler kullan.

@@ -1,6 +1,6 @@
 [![TReaperTR · Systems designer. A traveller holds a lantern above a bridge at sunset.](./assets/profile-en.png)](https://reaperguild.com/)
 
-[**Türkçe**](./README.tr.md) · [Kahya Jr.](./reaper/README.md) · [ReapeR RPG](./roblox/reaper/README.md) · [Tidebound Rails](./roblox/tidebound-rails/README.md) · [Vardenk](https://treapertr.github.io/Vardenk/)
+[**Türkçe**](./README.tr.md) · [Kahya Jr.](./reaper/README.md) · [ReapeR RPG](./roblox/reaper/README.md) · [Tidebound Rails](./roblox/tidebound-rails/README.md) · [AetherPlayer](https://github.com/TReaperTR/aether-player) · [Vardenk](https://treapertr.github.io/Vardenk/)
 
 I build the Discord bot and website for [ReapeR](https://reaperguild.com/hakkimizda), a Turkish anime and gaming community. Players keep the same character and progress as they move between the two. I also design two games on Roblox, an action RPG and a tower defense game.
 
@@ -49,6 +49,16 @@ A train missing for twelve years returns at midnight. A ticket on board bears yo
 
 ## Open source
 
+### [AetherPlayer](https://github.com/TReaperTR/aether-player)
+
+<img align="right" width="94" alt="AetherPlayer obsidian squircle icon with a geometric A play prism" src="./assets/aether-player.png">
+
+A native Windows desktop cinema client for Stremio built in Rust with GPUI (Direct3D 11) and dynamic `libmpv` playback. Instead of wrapping a browser, hardware-decoded video and bundled GLSL shaders render directly beneath a borderless HUD, alongside 1-to-1 Stremio Cloud sync, a tracked series release calendar, clickable cast filmographies, local taste recommendations and contextual LLM subtitle translation.
+
+Packaged as a standalone Windows GUI binary at [version 0.2.0](https://github.com/TReaperTR/aether-player/releases/tag/v0.2.0). Automated checks cover offline logic, privacy invariants and MSVC builds on Windows.
+
+[Download v0.2.0](https://github.com/TReaperTR/aether-player/releases/tag/v0.2.0) · [Changelog](https://github.com/TReaperTR/aether-player/blob/main/CHANGELOG.md) · [Automated checks](https://github.com/TReaperTR/aether-player/actions/workflows/ci.yml)
+
 ### [Vardenk](https://github.com/TReaperTR/Vardenk)
 
 <img align="right" width="94" alt="A home above a small shop" src="./assets/shop.png">
@@ -71,4 +81,4 @@ A standalone Node.js and SQLite library I wrote around one idea from [ReapeR’s
 
 The Roblox games, Kahya Jr. and the community website have private source code. I use AI to help write code and tests.
 
-Feedback in English or Turkish is welcome on [Vardenk](https://github.com/TReaperTR/Vardenk/issues/new/choose) and [ReapeR Rewards](https://github.com/TReaperTR/reaper-rewards/issues/new/choose). Please use fictional data in examples.
+Feedback in English or Turkish is welcome on [AetherPlayer](https://github.com/TReaperTR/aether-player/issues/new), [Vardenk](https://github.com/TReaperTR/Vardenk/issues/new/choose) and [ReapeR Rewards](https://github.com/TReaperTR/reaper-rewards/issues/new/choose). Please use fictional data in examples.
