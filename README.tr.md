@@ -55,9 +55,9 @@ On iki yıldır kayıp olan tren gece yarısı geri dönüyor. İçinde sana ait
 
 Stremio ile film ve dizi izlemek için geliştirdiğim hızlı ve hafif bir Windows masaüstü uygulaması. Anında açılır, ücretli Debrid servisine gerek kalmadan en hızlı ücretsiz kaynakları öne çıkarır ve çerçevesiz bir sinema oynatıcısında akıcı izleme sunar. Stremio kütüphaneni eşitleyebilir, takip ettiğin dizilerin yeni bölümlerini yayın takviminden izleyebilir, oyuncuların diğer yapımlarına bakabilir ve İngilizce altyazıları yapay zekâyla doğal Türkçeye çevirebilirsin.
 
-[0.3.0 sürümünde](https://github.com/TReaperTR/aether-player/releases/tag/v0.3.0) taşınabilir Windows uygulaması olarak yayınlandı. İstersen misafir olarak hemen göz atabilir, istersen tek tıkla Stremio hesabını bağlayabilirsin.
+[0.3.1 sürümünde](https://github.com/TReaperTR/aether-player/releases/tag/v0.3.1) taşınabilir Windows uygulaması olarak yayınlandı. İstersen misafir olarak hemen göz atabilir, istersen tek tıkla Stremio hesabını bağlayabilirsin.
 
-[v0.3.0’ı indir](https://github.com/TReaperTR/aether-player/releases/tag/v0.3.0) · [Ekran görüntüleri ve özellikler](https://github.com/TReaperTR/aether-player#screenshots) · [Değişiklik günlüğü](https://github.com/TReaperTR/aether-player/blob/main/CHANGELOG.md)
+[v0.3.1’ı indir](https://github.com/TReaperTR/aether-player/releases/tag/v0.3.1) · [Ekran görüntüleri ve özellikler](https://github.com/TReaperTR/aether-player#screenshots) · [Değişiklik günlüğü](https://github.com/TReaperTR/aether-player/blob/main/CHANGELOG.md)
 
 ### [Vardenk](https://github.com/TReaperTR/Vardenk)
 

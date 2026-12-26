@@ -55,9 +55,9 @@ A train missing for twelve years returns at midnight. A ticket on board bears yo
 
 A fast, lightweight Windows desktop app I built for watching movies and series with Stremio. It starts up right away, finds the fastest free streams without needing a paid Debrid service, and plays video inside a clean, borderless cinema player. You can sync your Stremio library, follow upcoming episodes on a release calendar, explore cast filmographies, and translate English subtitles into natural Turkish with AI.
 
-Available as a portable Windows download at [version 0.3.0](https://github.com/TReaperTR/aether-player/releases/tag/v0.3.0). Browse immediately as a guest, or connect your Stremio account in one click.
+Available as a portable Windows download at [version 0.3.1](https://github.com/TReaperTR/aether-player/releases/tag/v0.3.1). Browse immediately as a guest, or connect your Stremio account in one click.
 
-[Download v0.3.0](https://github.com/TReaperTR/aether-player/releases/tag/v0.3.0) · [Screenshots & features](https://github.com/TReaperTR/aether-player#screenshots) · [Changelog](https://github.com/TReaperTR/aether-player/blob/main/CHANGELOG.md)
+[Download v0.3.1](https://github.com/TReaperTR/aether-player/releases/tag/v0.3.1) · [Screenshots & features](https://github.com/TReaperTR/aether-player#screenshots) · [Changelog](https://github.com/TReaperTR/aether-player/blob/main/CHANGELOG.md)
 
 ### [Vardenk](https://github.com/TReaperTR/Vardenk)
 
